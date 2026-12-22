@@ -1,0 +1,482 @@
+{
+  "testSessionId": "bada6227-446c-44bd-8e40-66ed6d09b2d3",
+  "sohc": 100.0,
+  "rulKm": 59183,
+  "rulYears": 5.9,
+  "avgVoltage": 0,
+  "avgCurrent": 0,
+  "minVoltage": 0,
+  "maxVoltage": 0,
+  "dataPoints": 0,
+  "analysisTimestamp": "2026-03-06 15:41:46 IST",
+  "input_parameters": {
+    "odometer_km": 55,
+    "time_on_road_days": 2,
+    "time_years": 0.01,
+    "oem": "Bajaj",
+    "make": "Chetak 3502",
+    "model": "Chetak 3502",
+    "variant": "3.5kWh",
+    "vin": "MYH",
+    "registration": "",
+    "purchase_year": 2026,
+    "battery_capacity_kwh": 3.5
+  },
+  "soh_analysis": {
+    "sohc_pct": 100.0,
+    "sohr_pct": 100.0,
+    "nameplate_capacity_kwh": 3.5,
+    "residual_capacity_kwh": 3.5,
+    "eol_odometer_range_km": {
+      "lower_bound": 59042,
+      "average": 59238,
+      "upper_bound": 59435
+    },
+    "eol_time_range_days": {
+      "lower_bound": 2150,
+      "average": 2157,
+      "upper_bound": 2164
+    },
+    "rul_km_remaining": 59183,
+    "rul_time_remaining_years": 5.9,
+    "rul_time_remaining_days": 2155,
+    "benchmarking_pct_odo": 68.8,
+    "benchmarking_pct_time": 93.8
+  },
+  "battery_valuation": {
+    "currency": "INR",
+    "batteryValueNewInr": 42000,
+    "healthFactor": 0.964,
+    "usageFactor": 0.94,
+    "lowEstimate": 34094,
+    "midEstimate": 40111,
+    "highEstimate": 46127,
+    "pricePerKwh": 12000,
+    "f_risk": 0.95,
+    "f_market": 1.1,
+    "v_floor_inr": 6300
+  },
+  "vehicle_valuation": {
+    "currency": "INR",
+    "lowEstimate": 112382,
+    "avgEstimate": 125136,
+    "highEstimate": 133638,
+    "vehicle_model": "Bajaj_Chetak_3502_3.5kWh",
+    "new_vehicle_price_inr": 131500,
+    "vehicle_chemistry": "NMC",
+    "vehicle_stress_score": 0.15,
+    "vehicle_demand_score": 0.6,
+    "vehicle_risk_score": 0.1,
+    "vehicle_design_life_km": 65000
+  },
+  "visualization_data": {
+    "rangePrediction": {
+      "timeseries": [
+        {
+          "ageYears": 0.0,
+          "expectedRange": 130,
+          "upperBound": 143,
+          "lowerBound": 117
+        },
+        {
+          "ageYears": 0.3,
+          "expectedRange": 117,
+          "upperBound": 129,
+          "lowerBound": 106
+        },
+        {
+          "ageYears": 0.6,
+          "expectedRange": 116,
+          "upperBound": 128,
+          "lowerBound": 105
+        },
+        {
+          "ageYears": 0.9,
+          "expectedRange": 115,
+          "upperBound": 127,
+          "lowerBound": 104
+        },
+        {
+          "ageYears": 1.2,
+          "expectedRange": 114,
+          "upperBound": 125,
+          "lowerBound": 102
+        },
+        {
+          "ageYears": 1.5,
+          "expectedRange": 113,
+          "upperBound": 124,
+          "lowerBound": 101
+        },
+        {
+          "ageYears": 1.8,
+          "expectedRange": 111,
+          "upperBound": 123,
+          "lowerBound": 100
+        },
+        {
+          "ageYears": 2.1,
+          "expectedRange": 110,
+          "upperBound": 121,
+          "lowerBound": 99
+        },
+        {
+          "ageYears": 2.3,
+          "expectedRange": 109,
+          "upperBound": 120,
+          "lowerBound": 98
+        },
+        {
+          "ageYears": 2.6,
+          "expectedRange": 108,
+          "upperBound": 119,
+          "lowerBound": 97
+        },
+        {
+          "ageYears": 2.8,
+          "expectedRange": 107,
+          "upperBound": 117,
+          "lowerBound": 96
+        },
+        {
+          "ageYears": 3.0,
+          "expectedRange": 106,
+          "upperBound": 116,
+          "lowerBound": 95
+        },
+        {
+          "ageYears": 3.2,
+          "expectedRange": 104,
+          "upperBound": 115,
+          "lowerBound": 94
+        },
+        {
+          "ageYears": 3.4,
+          "expectedRange": 103,
+          "upperBound": 114,
+          "lowerBound": 93
+        },
+        {
+          "ageYears": 3.6,
+          "expectedRange": 102,
+          "upperBound": 112,
+          "lowerBound": 92
+        },
+        {
+          "ageYears": 3.8,
+          "expectedRange": 101,
+          "upperBound": 111,
+          "lowerBound": 91
+        },
+        {
+          "ageYears": 4.0,
+          "expectedRange": 100,
+          "upperBound": 110,
+          "lowerBound": 90
+        },
+        {
+          "ageYears": 4.2,
+          "expectedRange": 98,
+          "upperBound": 108,
+          "lowerBound": 89
+        },
+        {
+          "ageYears": 4.4,
+          "expectedRange": 97,
+          "upperBound": 107,
+          "lowerBound": 88
+        },
+        {
+          "ageYears": 4.5,
+          "expectedRange": 96,
+          "upperBound": 106,
+          "lowerBound": 86
+        },
+        {
+          "ageYears": 4.7,
+          "expectedRange": 95,
+          "upperBound": 104,
+          "lowerBound": 85
+        },
+        {
+          "ageYears": 4.8,
+          "expectedRange": 94,
+          "upperBound": 103,
+          "lowerBound": 84
+        },
+        {
+          "ageYears": 5.0,
+          "expectedRange": 93,
+          "upperBound": 102,
+          "lowerBound": 83
+        },
+        {
+          "ageYears": 5.1,
+          "expectedRange": 91,
+          "upperBound": 100,
+          "lowerBound": 82
+        },
+        {
+          "ageYears": 5.2,
+          "expectedRange": 90,
+          "upperBound": 99,
+          "lowerBound": 81
+        },
+        {
+          "ageYears": 5.4,
+          "expectedRange": 89,
+          "upperBound": 98,
+          "lowerBound": 80
+        },
+        {
+          "ageYears": 5.5,
+          "expectedRange": 88,
+          "upperBound": 97,
+          "lowerBound": 79
+        },
+        {
+          "ageYears": 5.6,
+          "expectedRange": 87,
+          "upperBound": 95,
+          "lowerBound": 78
+        },
+        {
+          "ageYears": 5.7,
+          "expectedRange": 85,
+          "upperBound": 94,
+          "lowerBound": 77
+        },
+        {
+          "ageYears": 5.8,
+          "expectedRange": 84,
+          "upperBound": 93,
+          "lowerBound": 76
+        },
+        {
+          "ageYears": 5.9,
+          "expectedRange": 83,
+          "upperBound": 91,
+          "lowerBound": 75
+        }
+      ],
+      "metadata": {
+        "xAxisLabel": "Time (Days)",
+        "yAxisLabel": "Expected Range",
+        "unit": "km"
+      }
+    },
+    "soh_vs_odometer": {
+      "odo_lower": [
+        55,
+        3039,
+        6273,
+        9428,
+        12391,
+        15244,
+        17987,
+        20662,
+        23191,
+        25610,
+        27996,
+        30194,
+        32372,
+        34396,
+        36444,
+        38338,
+        40184,
+        41918,
+        43633,
+        45254,
+        46808,
+        48318,
+        49732,
+        51097,
+        52395,
+        53645,
+        54826,
+        55952,
+        57023,
+        58053,
+        59042
+      ],
+      "odo_upper": [
+        55,
+        3704,
+        6944,
+        10017,
+        12980,
+        15806,
+        18577,
+        21252,
+        23781,
+        26168,
+        28531,
+        30737,
+        32926,
+        34975,
+        36924,
+        38890,
+        40642,
+        42480,
+        44086,
+        45778,
+        47233,
+        48743,
+        50176,
+        51522,
+        52834,
+        54043,
+        55224,
+        56350,
+        57421,
+        58478,
+        59435
+      ],
+      "y_soh_c": [
+        0.9998990479452055,
+        0.9898990479452054,
+        0.9798990479452054,
+        0.9698990479452054,
+        0.9598990479452054,
+        0.9498990479452054,
+        0.9398990479452054,
+        0.9298990479452054,
+        0.9198990479452054,
+        0.9098990479452054,
+        0.8998990479452054,
+        0.8898990479452054,
+        0.8798990479452053,
+        0.8698990479452053,
+        0.8598990479452053,
+        0.8498990479452053,
+        0.8398990479452053,
+        0.8298990479452053,
+        0.8198990479452053,
+        0.8098990479452053,
+        0.7998990479452053,
+        0.7898990479452053,
+        0.7798990479452053,
+        0.7698990479452053,
+        0.7598990479452052,
+        0.7498990479452052,
+        0.7398990479452052,
+        0.7298990479452052,
+        0.7198990479452052,
+        0.7098990479452052,
+        0.6998990479452052
+      ],
+      "threshold": 0.7
+    },
+    "soh_vs_time_on_road": {
+      "time_lower": [
+        2,
+        111,
+        229,
+        344,
+        452,
+        556,
+        655,
+        752,
+        844,
+        932,
+        1019,
+        1099,
+        1179,
+        1253,
+        1328,
+        1397,
+        1464,
+        1527,
+        1589,
+        1648,
+        1705,
+        1760,
+        1811,
+        1861,
+        1908,
+        1954,
+        1997,
+        2038,
+        2077,
+        2114,
+        2150
+      ],
+      "time_upper": [
+        2,
+        135,
+        253,
+        365,
+        473,
+        576,
+        676,
+        773,
+        865,
+        952,
+        1038,
+        1119,
+        1199,
+        1274,
+        1345,
+        1417,
+        1481,
+        1547,
+        1605,
+        1667,
+        1720,
+        1775,
+        1827,
+        1876,
+        1924,
+        1968,
+        2011,
+        2052,
+        2091,
+        2129,
+        2164
+      ],
+      "y_soh_c": [
+        0.9998990479452055,
+        0.9898990479452054,
+        0.9798990479452054,
+        0.9698990479452054,
+        0.9598990479452054,
+        0.9498990479452054,
+        0.9398990479452054,
+        0.9298990479452054,
+        0.9198990479452054,
+        0.9098990479452054,
+        0.8998990479452054,
+        0.8898990479452054,
+        0.8798990479452053,
+        0.8698990479452053,
+        0.8598990479452053,
+        0.8498990479452053,
+        0.8398990479452053,
+        0.8298990479452053,
+        0.8198990479452053,
+        0.8098990479452053,
+        0.7998990479452053,
+        0.7898990479452053,
+        0.7798990479452053,
+        0.7698990479452053,
+        0.7598990479452052,
+        0.7498990479452052,
+        0.7398990479452052,
+        0.7298990479452052,
+        0.7198990479452052,
+        0.7098990479452052,
+        0.6998990479452052
+      ],
+      "threshold": 0.7
+    }
+  },
+  "test_session_info": {
+    "test_id": "bada6227-446c-44bd-8e40-66ed6d09b2d3",
+    "test_name": "Bajaj Chetak 3502 Test",
+    "test_session_key": "uat_test_mmeqfs3r_xwtxxh",
+    "start_time": "2026-03-06 15:39:14",
+    "end_time": "2026-03-06 15:39:52",
+    "duration_minutes": 1,
+    "fawkes_id": "fawkeslink_17BB54"
+  }
+}
